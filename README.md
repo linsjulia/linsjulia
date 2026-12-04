@@ -58,6 +58,8 @@ Olá! Sou a Julia Lins, estudante de Desenvolvimento de Software Multiplataforma
 - 📋 **Metodologias ágeis:** Conhecimento e aplicação de Scrum e Kanban, incluindo sua utilização na organização e no desenvolvimento do projeto NutriMente.
 - 📚 **Hobbies:** Jogos digitais, música e aprendizagem de novos idiomas.
 
+
+
 <!-- PROJETOS -->
 
 ## 🚀 Projeto em destaque
@@ -70,13 +72,24 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 
 **Tecnologias utilizadas:**
 
-- **Front-end:** Next.js, React e TypeScript
-- **Back-end:** Java e Spring Boot
-- **Bancos de dados:** SQL Server e MongoDB
+<div align="center">
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts" alt="Next.js, React e TypeScript" />
+
+**Back-end**
+
+<img src="https://skillicons.dev/icons?i=java,spring" alt="Java e Spring Boot" />
+
+**Bancos de dados**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="SQL e MongoDB" />
+
+</div>
 
 **Atuação e práticas:**
 
-- Desenvolvimento do Front-end
 - Liderança e organização do projeto integrador.
 - Aplicação de metodologias ágeis, como Scrum e Kanban.
 - Organização das atividades e acompanhamento das etapas de desenvolvimento.
@@ -89,13 +102,13 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 
 <div align="center">
 
-### Linguagens de Programação
+### Linguagens e Tecnologias Web
 
 <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css" alt="Linguagens de programação" />
 
 ### Frameworks e Ferramentas
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,spring,nodejs,figma,tailwind" alt="Frameworks e ferramentas" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,figma,tailwind" alt="Frameworks e ferramentas" />
 
 </div>
 
