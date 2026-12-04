@@ -2,29 +2,33 @@
 <!-- CABEÇALHO -->
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,python,java,vue" height="45" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,html,css,python,java" height="45" alt="Tecnologias" />
 </div>
 
-<table>
-  <tr>
-    <td valign="middle">
-      <h1>Olá! 👋 Eu sou a Julia Lins</h1>
-      <h3>Desenvolvedora em formação | Front-end & Back-end</h3>
-      <p>
-        Construindo soluções, explorando tecnologias e transformando ideias em projetos.
-      </p>
-      <a href="https://github.com/linsjulia">
-        <img src="https://img.shields.io/badge/GitHub-3900A8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      </a>
-      <a href="in/j%C3%BAlia-lins-pereira">
-        <img src="https://img.shields.io/badge/LinkedIn-6C45B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-      </a>
-    </td>
-    <td align="right">
-      <img src="https://github.com/linsjulia.png" width="160" alt="Avatar da Julia" />
-    </td>
-  </tr>
-</table>
+<br>
+
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="left" valign="middle">
+        <h1>Olá! 👋 Eu sou a Julia Lins</h1>
+        <h3>Desenvolvedora em formação | Front-end & Back-end</h3>
+        <p>
+          Construindo soluções, explorando tecnologias e transformando ideias em projetos.
+        </p>
+        <a href="https://github.com/linsjulia">
+          <img src="https://img.shields.io/badge/GitHub-3900A8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        </a>
+        <a href="">
+          <img src="https://img.shields.io/badge/LinkedIn-6C45B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://github.com/linsjulia.png" width="160" alt="Avatar da Julia" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -71,6 +75,7 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 - **Bancos de dados:** SQL Server e MongoDB
 
 **Atuação e práticas:**
+
 - Desenvolvimento do Front-end
 - Liderança e organização do projeto integrador.
 - Aplicação de metodologias ágeis, como Scrum e Kanban.
@@ -90,7 +95,7 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 
 ### Frameworks e Ferramentas
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,spring,nodejs,figma,tailwind" alt="Frameworks e bibliotecas" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,spring,nodejs,figma,tailwind" alt="Frameworks e ferramentas" />
 
 </div>
 
