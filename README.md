@@ -58,8 +58,8 @@ Olá! Sou a Julia Lins, estudante de Desenvolvimento de Software Multiplataforma
 - 📋 **Metodologias ágeis:** Conhecimento e aplicação de Scrum e Kanban, incluindo sua utilização na organização e no desenvolvimento do projeto NutriMente.
 - 📚 **Hobbies:** Jogos digitais, música e aprendizagem de novos idiomas.
 
-
-
+<br>
+<br>
 <!-- PROJETOS -->
 
 ## 🚀 Projeto em destaque
@@ -114,7 +114,10 @@ Olá! Sou a Julia Lins, estudante de Desenvolvimento de Software Multiplataforma
 
 ### Linguagens e Tecnologias Web
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,sql,html,css" alt="Linguagens de programação" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css" height="48" alt="Linguagens e tecnologias" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" height="28" alt="SQL" />
+</p>
 
 ### Frameworks e Ferramentas
 
