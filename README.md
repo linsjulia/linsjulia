@@ -2,7 +2,7 @@
 <!-- CABEÇALHO -->
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,html,css,python,java" height="45" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,java,html,css,tailwind," height="45" alt="Tecnologias" />
 </div>
 
 <br>
@@ -66,37 +66,39 @@ Olá! Sou a Julia Lins, estudante de Desenvolvimento de Software Multiplataforma
 
 ### 🥗 NutriMente - Projeto Integrador Semestral
 
-<img src="./assets/nutrimente-logo.png" width="90" align="right" alt="Logo NutriMente" />
-
-Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo um acompanhamento integrado entre saúde mental e alimentação.
-
-🔗 **Repositório:** [github.com/linsjulia/NutriMente](https://github.com/linsjulia/NutriMente)
+<table>
+  <tr>
+    <td align="left" valign="middle" width="110">
+      <img src="./assets/nutrimente-logo.png" width="95" alt="Logo NutriMente" />
+    </td>
+    <td align="left" valign="middle">
+      Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo um acompanhamento integrado entre saúde mental e alimentação.
+      <br><br>
+      🔗 <strong>Repositório:</strong> <a href="https://github.com/linsjulia/NutriMente">github.com/linsjulia/NutriMente</a>
+    </td>
+  </tr>
+</table>
 
 **Tecnologias utilizadas:**
 
-<div align="center">
-
 **Front-end**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" alt="Next.js, React, TypeScript e Tailwind" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" height="48" alt="Next.js, React, TypeScript e Tailwind CSS" />
 
 **Back-end**
 
-<img src="https://skillicons.dev/icons?i=java,spring" alt="Java e Spring Boot" />
+<img src="https://skillicons.dev/icons?i=java,spring" height="48" alt="Java e Spring Boot" />
 
 **Bancos de dados**
 
-<img src="https://skillicons.dev/icons?i=mongodb" alt="SQL e MongoDB" />
+<img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="Microsoft SQL Server" />
 
 **Infraestrutura e ferramentas**
 
 <img src="https://skillicons.dev/icons?i=docker,azure" height="48" alt="Docker e Microsoft Azure" />
 
-</div>
-
 **Atuação e práticas:**
-
 - Desenvolvimento do Front-end
 - Liderança e organização do projeto integrador.
 - Aplicação de metodologias ágeis, como Scrum e Kanban.
@@ -112,7 +114,7 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 
 ### Linguagens e Tecnologias Web
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css" alt="Linguagens de programação" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,sql,html,css" alt="Linguagens de programação" />
 
 ### Frameworks e Ferramentas
 
