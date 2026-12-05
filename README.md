@@ -66,6 +66,8 @@ Olá! Sou a Julia Lins, estudante de Desenvolvimento de Software Multiplataforma
 
 ### 🥗 NutriMente - Projeto Integrador Semestral
 
+<img src="./assets/nutrimente-logo.png" width="90" align="right" alt="Logo NutriMente" />
+
 Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo um acompanhamento integrado entre saúde mental e alimentação.
 
 🔗 **Repositório:** [github.com/linsjulia/NutriMente](https://github.com/linsjulia/NutriMente)
@@ -76,7 +78,7 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 
 **Front-end**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts" alt="Next.js, React e TypeScript" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" alt="Next.js, React, TypeScript e Tailwind" />
 
 **Back-end**
 
@@ -84,12 +86,18 @@ Plataforma web que conecta pacientes a psicólogos e nutricionistas, promovendo 
 
 **Bancos de dados**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="SQL e MongoDB" />
+<img src="https://skillicons.dev/icons?i=mongodb" alt="SQL e MongoDB" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="Microsoft SQL Server" />
+
+**Infraestrutura e ferramentas**
+
+<img src="https://skillicons.dev/icons?i=docker,azure" height="48" alt="Docker e Microsoft Azure" />
 
 </div>
 
 **Atuação e práticas:**
 
+- Desenvolvimento do Front-end
 - Liderança e organização do projeto integrador.
 - Aplicação de metodologias ágeis, como Scrum e Kanban.
 - Organização das atividades e acompanhamento das etapas de desenvolvimento.
