@@ -114,10 +114,7 @@ Olá! Sou a Julia Lins, estudante de Desenvolvimento de Software Multiplataforma
 
 ### Linguagens e Tecnologias Web
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css" height="48" alt="Linguagens e tecnologias" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" height="28" alt="SQL" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,mysql,html,css" height="48" alt="Linguagens e tecnologias" />
 
 ### Frameworks e Ferramentas
 
